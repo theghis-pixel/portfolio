@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Cyrille Dinah</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#222;
+}
+
+header{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:36px;
+}
+
+header p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+section{
+    padding:50px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    min-width:150px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:28px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:80%;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Malanda Theghis Ouenebe Cyrille Dinah</h1>
+    <p>Développeur Web Junior</p>
+</header>
+
+<section class="about">
+    <h2>À propos</h2>
+    <p>
+        Étudiant en développement web chez GOMYCODE, passionné par la technologie
+        et la création de sites web modernes et responsives.
+    </p>
+</section>
+
+<section class="skills">
+    <h2>Compétences</h2>
+
+    <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Responsive Design</div>
+    </div>
+</section>
+
+<section class="projects">
+    <h2>Projets</h2>
+
+    <div class="project-card">
+        <h3>Site Web Statique</h3>
+        <p>Création d’un site web moderne avec HTML et CSS.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Site Responsive</h3>
+        <p>Développement d’un site adaptable sur mobile, tablette et ordinateur.</p>
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+
+    <p>Email : ouenedinah@gmail.com</p>
+    <p>Téléphone : +221 71 017 72 08</p>
+    <p>Localisation : Dakar, Sénégal</p>
+</section>
+
+<footer>
+    <p>© 2026 - Cyrille Dinah</p>
+</footer>
+
+</body>
+</html>
